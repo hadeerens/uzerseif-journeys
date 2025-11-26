@@ -10,43 +10,43 @@ import mountainImg from "@/assets/trip-mountain.jpg";
 const trips = [
   {
     id: 1,
-    title: "سفاري الصحراء",
-    location: "دبي، الإمارات",
-    duration: "3 أيام",
-    price: "2500",
+    title: "الأقصر وأسوان",
+    location: "الأقصر وأسوان",
+    duration: "4 أيام",
+    price: "2800",
     rating: 4.9,
-    image: desertImg,
-    description: "تجربة مغامرة صحراوية فريدة مع ركوب الجمال والتخييم تحت النجوم"
+    image: culturalImg,
+    description: "استكشف الحضارة المصرية القديمة وزر معابد الكرنك والأقصر ومعبد فيلة"
   },
   {
     id: 2,
-    title: "شواطئ المالديف",
-    location: "المالديف",
-    duration: "7 أيام",
-    price: "8500",
+    title: "الغردقة والبحر الأحمر",
+    location: "الغردقة",
+    duration: "5 أيام",
+    price: "3500",
     rating: 5.0,
     image: beachImg,
-    description: "استرخ على أجمل الشواطئ الاستوائية مع مياه صافية كالكريستال"
+    description: "استمتع بالشواطئ الرائعة والغوص في أجمل الشعاب المرجانية"
   },
   {
     id: 3,
-    title: "المعابد التاريخية",
-    location: "الأقصر، مصر",
-    duration: "4 أيام",
-    price: "3200",
+    title: "واحة سيوة",
+    location: "سيوة، مطروح",
+    duration: "3 أيام",
+    price: "2200",
     rating: 4.8,
-    image: culturalImg,
-    description: "استكشف الحضارة المصرية القديمة وزر أشهر المعابد والآثار"
+    image: desertImg,
+    description: "رحلة سفاري صحراوية إلى واحة سيوة وزيارة معبد آمون والبحيرات المالحة"
   },
   {
     id: 4,
-    title: "جبال الألب",
-    location: "سويسرا",
+    title: "شرم الشيخ",
+    location: "شرم الشيخ، جنوب سيناء",
     duration: "5 أيام",
-    price: "6800",
+    price: "4200",
     rating: 4.9,
     image: mountainImg,
-    description: "مغامرة جبلية خلابة مع أجمل المناظر الطبيعية والثلوج"
+    description: "استمتع بجمال البحر الأحمر وزيارة محمية رأس محمد وسانت كاترين"
   },
 ];
 
