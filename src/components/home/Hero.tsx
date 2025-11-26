@@ -18,10 +18,10 @@ const Hero = () => {
       {/* Content */}
       <div className="relative z-10 container mx-auto px-4 text-center animate-fade-in-up">
         <h1 className="text-5xl md:text-7xl font-bold text-white mb-6 drop-shadow-lg">
-          اكتشف العالم معنا
+          اكتشف جمال مصر معنا
         </h1>
         <p className="text-xl md:text-2xl text-white/90 mb-8 max-w-2xl mx-auto drop-shadow">
-          رحلات سياحية مميزة إلى أجمل الوجهات حول العالم. نوفر لك تجربة سفر لا تُنسى مليئة بالمغامرات والذكريات
+          رحلات سياحية مميزة إلى أجمل الوجهات السياحية في مصر. استكشف تاريخ الفراعنة، جمال البحر الأحمر، وسحر الواحات
         </p>
 
         {/* CTA Buttons */}

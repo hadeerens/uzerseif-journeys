@@ -13,69 +13,102 @@ import mountainImg from "@/assets/trip-mountain.jpg";
 const allTrips = [
   {
     id: 1,
-    title: "سفاري الصحراء",
-    location: "دبي، الإمارات",
-    duration: "3 أيام",
-    price: "2500",
+    title: "الأقصر وأسوان",
+    location: "الأقصر وأسوان",
+    duration: "4 أيام",
+    price: "2800",
     rating: 4.9,
-    image: desertImg,
-    description: "تجربة مغامرة صحراوية فريدة مع ركوب الجمال والتخييم تحت النجوم",
-    category: "مغامرات"
+    image: culturalImg,
+    description: "استكشف الحضارة المصرية القديمة وزر معابد الكرنك والأقصر ومعبد فيلة",
+    category: "ثقافية"
   },
   {
     id: 2,
-    title: "شواطئ المالديف",
-    location: "المالديف",
-    duration: "7 أيام",
-    price: "8500",
+    title: "الغردقة والبحر الأحمر",
+    location: "الغردقة",
+    duration: "5 أيام",
+    price: "3500",
     rating: 5.0,
     image: beachImg,
-    description: "استرخ على أجمل الشواطئ الاستوائية مع مياه صافية كالكريستال",
+    description: "استمتع بالشواطئ الرائعة والغوص في أجمل الشعاب المرجانية",
     category: "شواطئ"
   },
   {
     id: 3,
-    title: "المعابد التاريخية",
-    location: "الأقصر، مصر",
-    duration: "4 أيام",
-    price: "3200",
+    title: "واحة سيوة",
+    location: "سيوة، مطروح",
+    duration: "3 أيام",
+    price: "2200",
     rating: 4.8,
-    image: culturalImg,
-    description: "استكشف الحضارة المصرية القديمة وزر أشهر المعابد والآثار",
-    category: "ثقافية"
-  },
-  {
-    id: 4,
-    title: "جبال الألب",
-    location: "سويسرا",
-    duration: "5 أيام",
-    price: "6800",
-    rating: 4.9,
-    image: mountainImg,
-    description: "مغامرة جبلية خلابة مع أجمل المناظر الطبيعية والثلوج",
-    category: "جبال"
-  },
-  {
-    id: 5,
-    title: "سفاري كينيا",
-    location: "نيروبي، كينيا",
-    duration: "6 أيام",
-    price: "5500",
-    rating: 4.7,
     image: desertImg,
-    description: "رحلة سفاري مثيرة لمشاهدة الحيوانات البرية في بيئتها الطبيعية",
+    description: "رحلة سفاري صحراوية إلى واحة سيوة وزيارة معبد آمون والبحيرات المالحة",
     category: "مغامرات"
   },
   {
+    id: 4,
+    title: "شرم الشيخ",
+    location: "شرم الشيخ، جنوب سيناء",
+    duration: "5 أيام",
+    price: "4200",
+    rating: 4.9,
+    image: mountainImg,
+    description: "استمتع بجمال البحر الأحمر وزيارة محمية رأس محمد وسانت كاترين",
+    category: "شواطئ"
+  },
+  {
+    id: 5,
+    title: "الإسكندرية الساحرة",
+    location: "الإسكندرية",
+    duration: "3 أيام",
+    price: "1800",
+    rating: 4.7,
+    image: beachImg,
+    description: "زيارة المدينة العروس واستكشاف قلعة قايتباي ومكتبة الإسكندرية",
+    category: "ثقافية"
+  },
+  {
     id: 6,
-    title: "جزر البهاما",
-    location: "جزر البهاما",
-    duration: "8 أيام",
-    price: "9200",
+    title: "دهب ونويبع",
+    location: "دهب، جنوب سيناء",
+    duration: "4 أيام",
+    price: "2900",
+    rating: 4.8,
+    image: mountainImg,
+    description: "استرخ في أجواء دهب الهادئة واستمتع بالغوص في البلو هول",
+    category: "شواطئ"
+  },
+  {
+    id: 7,
+    title: "الواحات البحرية",
+    location: "الواحات البحرية، الجيزة",
+    duration: "2 أيام",
+    price: "1500",
+    rating: 4.6,
+    image: desertImg,
+    description: "رحلة سفاري إلى الصحراء البيضاء والواحات البحرية",
+    category: "مغامرات"
+  },
+  {
+    id: 8,
+    title: "مرسى علم",
+    location: "مرسى علم، البحر الأحمر",
+    duration: "5 أيام",
+    price: "4500",
     rating: 4.9,
     image: beachImg,
-    description: "رحلة استوائية فاخرة مع أنشطة مائية متنوعة",
+    description: "الغوص مع السلاحف البحرية والدلافين في أنقى مياه البحر الأحمر",
     category: "شواطئ"
+  },
+  {
+    id: 9,
+    title: "القاهرة والأهرامات",
+    location: "القاهرة والجيزة",
+    duration: "3 أيام",
+    price: "2100",
+    rating: 5.0,
+    image: culturalImg,
+    description: "زيارة الأهرامات وأبو الهول والمتحف المصري وخان الخليلي",
+    category: "ثقافية"
   },
 ];
 
@@ -83,7 +116,7 @@ const Trips = () => {
   const [searchTerm, setSearchTerm] = useState("");
   const [selectedCategory, setSelectedCategory] = useState("الكل");
 
-  const categories = ["الكل", "مغامرات", "شواطئ", "ثقافية", "جبال"];
+  const categories = ["الكل", "مغامرات", "شواطئ", "ثقافية"];
 
   const filteredTrips = allTrips.filter((trip) => {
     const matchesSearch = trip.title.toLowerCase().includes(searchTerm.toLowerCase()) ||
