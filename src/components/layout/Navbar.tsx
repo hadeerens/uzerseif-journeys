@@ -18,21 +18,21 @@ const Navbar = () => {
   const isActive = (path: string) => location.pathname === path;
 
   return (
-    <nav className="fixed top-0 w-full bg-background/95 backdrop-blur-sm shadow-md z-50 transition-smooth">
-      <div className="container mx-auto px-4">
-        <div className="flex items-center justify-between h-20">
+    <nav className="fixed top-0 w-full bg-background/80 backdrop-blur-lg shadow-elegant z-50 transition-smooth border-b border-border/50">
+      <div className="container mx-auto px-4 lg:px-8">
+        <div className="flex items-center justify-between h-24">
           {/* Logo */}
-          <Link to="/" className="flex items-center space-x-2 hover:opacity-80 transition-smooth">
-            <img src={logo} alt="Uzerseif Logo" className="h-12 w-auto" />
+          <Link to="/" className="flex items-center space-x-2 hover:scale-105 transition-smooth group">
+            <img src={logo} alt="Uzer Saif Tours Logo" className="h-16 w-auto drop-shadow-lg" />
           </Link>
 
           {/* Desktop Navigation */}
-          <div className="hidden md:flex items-center space-x-reverse space-x-8">
+          <div className="hidden md:flex items-center space-x-reverse space-x-10">
             {navLinks.map((link) => (
               <Link
                 key={link.path}
                 to={link.path}
-                className={`text-base font-medium transition-smooth relative group ${
+                className={`text-lg font-semibold transition-smooth relative group ${
                   isActive(link.path)
                     ? "text-primary"
                     : "text-foreground hover:text-primary"
@@ -40,7 +40,7 @@ const Navbar = () => {
               >
                 {link.name}
                 <span
-                  className={`absolute -bottom-1 right-0 h-0.5 bg-primary transition-all duration-300 ${
+                  className={`absolute -bottom-2 right-0 h-1 bg-gradient-hero rounded-full transition-all duration-300 shadow-elegant ${
                     isActive(link.path) ? "w-full" : "w-0 group-hover:w-full"
                   }`}
                 />
@@ -50,7 +50,7 @@ const Navbar = () => {
 
           {/* CTA Button */}
           <div className="hidden md:block">
-            <Button className="gradient-hero shadow-elegant">
+            <Button className="gradient-hero shadow-elegant text-base font-bold px-8 py-6 rounded-xl hover:scale-105 transition-smooth">
               احجز رحلتك الآن
             </Button>
           </div>
@@ -58,32 +58,32 @@ const Navbar = () => {
           {/* Mobile Menu Button */}
           <button
             onClick={() => setIsOpen(!isOpen)}
-            className="md:hidden p-2 rounded-lg hover:bg-muted transition-smooth"
+            className="md:hidden p-3 rounded-xl hover:bg-primary/10 transition-smooth border border-border"
             aria-label="Toggle menu"
           >
-            {isOpen ? <X size={24} /> : <Menu size={24} />}
+            {isOpen ? <X size={28} className="text-primary" /> : <Menu size={28} className="text-primary" />}
           </button>
         </div>
 
         {/* Mobile Menu */}
         {isOpen && (
-          <div className="md:hidden py-4 animate-fade-in">
-            <div className="flex flex-col space-y-4">
+          <div className="md:hidden py-6 animate-fade-in border-t border-border/50">
+            <div className="flex flex-col space-y-3">
               {navLinks.map((link) => (
                 <Link
                   key={link.path}
                   to={link.path}
                   onClick={() => setIsOpen(false)}
-                  className={`text-base font-medium py-2 px-4 rounded-lg transition-smooth ${
+                  className={`text-lg font-semibold py-3 px-5 rounded-xl transition-smooth ${
                     isActive(link.path)
-                      ? "bg-primary text-primary-foreground"
+                      ? "gradient-hero text-primary-foreground shadow-elegant"
                       : "text-foreground hover:bg-muted"
                   }`}
                 >
                   {link.name}
                 </Link>
               ))}
-              <Button className="gradient-hero shadow-elegant w-full">
+              <Button className="gradient-hero shadow-elegant w-full text-base font-bold py-6 rounded-xl mt-4">
                 احجز رحلتك الآن
               </Button>
             </div>
